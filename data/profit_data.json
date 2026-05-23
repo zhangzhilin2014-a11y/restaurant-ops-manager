@@ -1,0 +1,48 @@
+{
+  "period": {
+    "start_date": "2026-05-18",
+    "end_date": "2026-05-24",
+    "days": 7,
+    "label": "5月第3周"
+  },
+  "revenue": {
+    "dine_in": 28000,
+    "meituan": 38000,
+    "eleme": 16000,
+    "jd": 0,
+    "douyin": 3000,
+    "dianping": 0,
+    "other": 0,
+    "food_cost": 25670,
+    "packaging_cost": 1420,
+    "labor_cost": 17000,
+    "rent": 3500,
+    "utilities": 1050,
+    "platform_fee_meituan": 7600,
+    "platform_fee_eleme": 3360,
+    "platform_fee_jd": 0,
+    "platform_fee_douyin": 540,
+    "promo_meituan": 1800,
+    "promo_eleme": 1400,
+    "promo_jd": 0,
+    "marketing_cost": 0,
+    "waste_cost": 680,
+    "depreciation": 1500,
+    "other_cost": 0
+  },
+  "channel_profits": {
+    "堂食": {"revenue": 28000, "food_cost": 8400, "packaging": 260, "platform_fee": 0, "promotion": 0},
+    "美团外卖": {"revenue": 38000, "food_cost": 11780, "packaging": 750, "platform_fee": 7600, "promotion": 1800},
+    "饿了么": {"revenue": 16000, "food_cost": 4960, "packaging": 260, "platform_fee": 3360, "promotion": 1400},
+    "京东外卖": {"revenue": 0, "food_cost": 0, "packaging": 0, "platform_fee": 0, "promotion": 0},
+    "抖音团购": {"revenue": 3000, "food_cost": 930, "packaging": 150, "platform_fee": 540, "promotion": 0},
+    "大众点评团购": {"revenue": 0, "food_cost": 0, "packaging": 0, "platform_fee": 0, "promotion": 0}
+  },
+  "suggestions": [
+    {"action": "暂停饿了么推广（ROI仅1:1.3），省下推广费用1400元/周", "effect": "周省1400元，不影响自然流量", "difficulty": "低", "person": "王店长"},
+    {"action": "周三做半价炸鸡活动，拉高一周最低谷", "effect": "预计周三+3500元营业额", "difficulty": "中", "person": "王店长"},
+    {"action": "增加2张双人桌，提高翻台率", "effect": "堂食+15%容量", "difficulty": "中", "person": "王店长"},
+    {"action": "腌制肉改为分两批腌制，降低损耗", "effect": "周省损耗约150元", "difficulty": "低", "person": "后厨老张"},
+    {"action": "提高年糕/薯条在菜单的排序位置", "effect": "高毛利品多卖，预计周增净利300元", "difficulty": "低", "person": "小李"}
+  ]
+}

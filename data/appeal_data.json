@@ -1,0 +1,68 @@
+{
+  "appeals": [
+    {
+      "date": "2026-05-23",
+      "platform": "美团外卖",
+      "order_id": "2026052318432100123",
+      "customer": "匿名用户",
+      "rating": "1星",
+      "content": "送到手炸鸡都软了，一点都不脆，跟图片差太远了，浪费钱。",
+      "category": "配送问题",
+      "related_dish": "经典韩式炸鸡(半只)",
+      "replied": "是",
+      "public_reply": "非常抱歉给您带来了不好的体验。核实到这单出餐正常，骑手取餐等了33分钟导致炸鸡回软。已联系骑手站优化配送，也升级了包装。欢迎再给我们一次机会。",
+      "appeal_category": "配送导致",
+      "appeal_reason": "出餐18:32，骑手19:05取餐（等待33分钟），19:28送达。配送总耗时56分钟，炸鸡回软系配送环节导致。同期出品75单元类似投诉。",
+      "evidence_order": "1.出餐记录截图 2.骑手取餐时间截图 3.送达时间截图 4.同期订单无投诉记录",
+      "status": "申诉中"
+    },
+    {
+      "date": "2026-05-22",
+      "platform": "饿了么",
+      "order_id": "2026052214560034567",
+      "customer": "用户***89",
+      "rating": "2星",
+      "content": "年糕太硬了，一点都不好吃。",
+      "category": "口味问题",
+      "related_dish": "韩式炒年糕",
+      "replied": "是",
+      "public_reply": "抱歉口味没能让您满意。年糕是当天新鲜制作的，口感偏Q弹是韩式年糕的正常特性。如果您喜欢更软糯的口感，下次可以备注'煮软一点'，我们会调整烹制时间。欢迎再来试试。",
+      "appeal_category": "",
+      "appeal_reason": "",
+      "evidence_order": "",
+      "status": "无需申诉"
+    },
+    {
+      "date": "2026-05-20",
+      "platform": "大众点评",
+      "order_id": "",
+      "customer": "美食达人小王",
+      "rating": "3星",
+      "content": "环境一般，桌子有点小，人多的时候有点挤。炸鸡味道还可以。",
+      "category": "环境问题",
+      "related_dish": "",
+      "replied": "是",
+      "public_reply": "感谢您的反馈！关于环境问题，我们已经在调整桌椅布局，下周会增加2张双人桌。炸鸡能得到您的认可非常开心，期待再次光临。",
+      "appeal_category": "",
+      "appeal_reason": "",
+      "evidence_order": "",
+      "status": "已回复"
+    }
+  ],
+  "appeal_tracks": [
+    {
+      "ref_index": 1,
+      "appeal_date": "2026-05-23",
+      "platform": "美团外卖",
+      "appeal_category": "配送导致",
+      "reason_summary": "配送耗时56分钟导致炸鸡回软，非门店出品问题",
+      "evidence_count": 4,
+      "review_status": "审核中",
+      "result": "",
+      "notes": "",
+      "second_appeal_date": "",
+      "final_result": "",
+      "lesson": ""
+    }
+  ]
+}

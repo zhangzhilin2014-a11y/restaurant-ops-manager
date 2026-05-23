@@ -1,0 +1,49 @@
+{
+  "date": "2026-05-23",
+  "basic_info": {
+    "date": "2026-05-23",
+    "weekday": "周五",
+    "weather": "晴",
+    "temperature": 28,
+    "holiday": "否",
+    "staff_count": 5,
+    "hours": 12,
+    "store_name": "韩大吉炸鸡(望京店)"
+  },
+  "channels": {
+    "堂食": {"revenue": 2850, "orders": 52, "refund_amount": 0, "refund_orders": 0, "platform_fee": 0, "promotion_cost": 0},
+    "美团外卖": {"revenue": 4620, "orders": 75, "refund_amount": 45, "refund_orders": 1, "platform_fee": 924, "promotion_cost": 180},
+    "饿了么": {"revenue": 1560, "orders": 26, "refund_amount": 0, "refund_orders": 0, "platform_fee": 312, "promotion_cost": 140},
+    "京东外卖": {"revenue": 0, "orders": 0, "refund_amount": 0, "refund_orders": 0, "platform_fee": 0, "promotion_cost": 0},
+    "抖音团购": {"revenue": 350, "orders": 5, "refund_amount": 0, "refund_orders": 0, "platform_fee": 21, "promotion_cost": 0},
+    "大众点评团购": {"revenue": 0, "orders": 0, "refund_amount": 0, "refund_orders": 0, "platform_fee": 0, "promotion_cost": 0},
+    "其他": {"revenue": 0, "orders": 0, "refund_amount": 0, "refund_orders": 0, "platform_fee": 0, "promotion_cost": 0}
+  },
+  "costs": {
+    "food_cost": 2814,
+    "packaging_cost": 160,
+    "labor_cost": 1500,
+    "rent_daily": 500,
+    "utilities": 150,
+    "platform_fee_total": 1257,
+    "promotion_total": 320,
+    "marketing_cost": 0,
+    "waste_cost": 130
+  },
+  "scores": {
+    "美团外卖": {"today": 4.7, "yesterday": 4.6, "bad_reviews_30d": 3},
+    "饿了么": {"today": 4.5, "yesterday": 4.6, "bad_reviews_30d": 5},
+    "京东外卖": {"today": null, "yesterday": null, "bad_reviews_30d": 0},
+    "大众点评": {"today": 4.6, "yesterday": 4.6, "bad_reviews_30d": 1},
+    "抖音团购": {"today": 4.8, "yesterday": 4.8, "bad_reviews_30d": 0}
+  },
+  "events": [
+    {"type": "差评", "description": "饿了么1条差评：炸鸡凉了（配送超时）", "impact": "中", "status": "已申诉"},
+    {"type": "损耗", "description": "鸡肉损耗偏高，昨日腌制鸡肉2.3kg报废", "impact": "低", "status": "已调整"}
+  ],
+  "todo": [
+    {"task": "跟进饿了么差评申诉结果", "person": "王店长", "deadline": "5/24"},
+    {"task": "周六备货量增加20%", "person": "小李", "deadline": "5/23 17:00"},
+    {"task": "确认下周半只鸡促销活动物料到位", "person": "王店长", "deadline": "5/25"}
+  ]
+}

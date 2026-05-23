@@ -1,0 +1,113 @@
+{
+  "activity_name": "疯狂星期三-韩式炸鸡半价日",
+  "overview": {
+    "activity_name": "疯狂星期三-韩式炸鸡半价日",
+    "activity_time": "2026.06.03 ~ 2026.06.24 (6月每周三)",
+    "activity_days": "4天",
+    "activity_type": "冲单+拉新",
+    "budget": 2000,
+    "actual_cost": 1680,
+    "person_in_charge": "王店长",
+    "staff_count": 5,
+    "background": "周三是一周最低谷，日均6500。竞品无周三活动。望京写字楼集中，午间白领客群为主。",
+    "competitor_activity": "隔壁'叫了个炸鸡'每周二做会员日，周三无竞品活动"
+  },
+  "activity_items": [
+    {
+      "name": "经典韩式炸鸡半价",
+      "description": "经典韩式炸鸡(半只)原价36→特价18元，限堂食+自取，每人限1份",
+      "original_price": 36,
+      "activity_price": 18,
+      "cost": 12,
+      "limit": "每人限1份，仅堂食/自取"
+    },
+    {
+      "name": "饮品加购半价",
+      "description": "点半价炸鸡+任意饮品，饮品半价；年糕/薯条+10元换购",
+      "original_price": 8,
+      "activity_price": 4,
+      "cost": 2,
+      "limit": "须与半价炸鸡同时购买"
+    },
+    {
+      "name": "外卖满减",
+      "description": "美团/饿了么'疯狂星期三'满69减15",
+      "original_price": 0,
+      "activity_price": 0,
+      "cost": 0,
+      "limit": "不参与半价炸鸡活动"
+    }
+  ],
+  "promotions": [
+    {
+      "format": "周三百度加投一站式推广至200/天",
+      "budget": 100,
+      "actual_cost": 100,
+      "exposure": 3000,
+      "clicks": 450,
+      "conversions": 30
+    },
+    {
+      "format": "微信群预约接龙+预热海报",
+      "budget": 0,
+      "actual_cost": 0,
+      "exposure": 800,
+      "clicks": 0,
+      "conversions": 25
+    },
+    {
+      "format": "门口易拉宝+桌贴",
+      "budget": 120,
+      "actual_cost": 120,
+      "exposure": 0,
+      "clicks": 0,
+      "conversions": 0
+    },
+    {
+      "format": "抖音发1条活动短视频",
+      "budget": 0,
+      "actual_cost": 0,
+      "exposure": 500,
+      "clicks": 60,
+      "conversions": 5
+    }
+  ],
+  "targets": {
+    "revenue": {"baseline": 6500, "target": 10000, "actual": 11200},
+    "orders": {"baseline": 105, "target": 165, "actual": 182},
+    "avg_order_value": {"baseline": 62, "target": 60, "actual": 61.5},
+    "new_customers": {"baseline": 8, "target": 22, "actual": 31},
+    "repeat_rate": {"baseline": 0.25, "target": 0.30, "actual": 0.28},
+    "dine_in_revenue": {"baseline": 1800, "target": 3500, "actual": 4800},
+    "delivery_revenue": {"baseline": 4700, "target": 6500, "actual": 6400},
+    "gross_margin": {"baseline": 0.70, "target": 0.55, "actual": 0.56},
+    "net_profit": {"baseline": 1200, "target": 1500, "actual": 1750}
+  },
+  "cost_details": {
+    "discount_cost_budget": 900, "discount_cost_actual": 850,
+    "promotion_cost_budget": 220, "promotion_cost_actual": 220,
+    "material_cost_budget": 120, "material_cost_actual": 120,
+    "labor_increment_budget": 200, "labor_increment_actual": 200,
+    "other_budget": 0, "other_actual": 0
+  },
+  "improvements": [
+    {
+      "problem": "外卖渠道参与度低，主要是堂食拉新",
+      "reason": "外卖只做了满减，没推半价活动（怕出品压力大）",
+      "solution": "下次在外卖平台也做'周三限定满减'，加大力度到满59减18",
+      "person": "王店长"
+    },
+    {
+      "problem": "出餐高峰排队时间超15分钟",
+      "reason": "半价炸鸡订单集中，后厨压力大",
+      "solution": "提前30分钟预热备料，半价品提前腌制好，高峰增派1人",
+      "person": "后厨老张"
+    },
+    {
+      "problem": "客单价略低于预期（61.5 vs 目标60，但加购率只有65%）",
+      "reason": "部分顾客只点半价品不加购",
+      "solution": "收银话术优化：'半价炸鸡+年糕只要28，比单点省8块'",
+      "person": "小李"
+    }
+  ]
+}
